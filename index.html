@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#f7f7f5">
+    <meta name="description" content="Selwyn Josh D. Dumangon is a beginner full-stack developer with a strong interest in backend development.">
+    <title>Selwyn Dumangon — Full-Stack Developer</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="masthead">
+        <nav class="navbar container" aria-label="Main navigation">
+            <a class="brand" href="#home" aria-label="Selwyn Dumangon, home">SJD<span></span></a>
+            <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="nav-links" aria-label="Open navigation">
+                <span></span><span></span>
+            </button>
+            <div class="nav-links" id="nav-links">
+                <a href="#skills">Skills</a>
+                <a href="#stack">Tech stack</a>
+                <a href="#projects">Projects</a>
+                <a class="nav-contact" href="#contact">Contact</a>
+            </div>
+        </nav>
+    </header>
+
+    <main id="main">
+        <section class="hero container" id="home" aria-labelledby="hero-title">
+            <div class="hero-copy">
+                <h1 id="hero-title">Hi, I’m Selwyn.<br><span>I build for the web.</span></h1>
+                <p class="hero-description">I’m a beginner full-stack developer with a stronger focus on backend development.</p>
+                <div class="hero-actions">
+                    <a class="button button-dark" href="#projects">Explore my work</a>
+                    <a class="text-link" href="https://github.com/Bojack360" target="_blank" rel="noreferrer">GitHub profile</a>
+                </div>
+            </div>
+            <div class="portrait-wrap">
+                <img src="assets/images/actualpic.jpg" alt="Portrait of Selwyn Josh D. Dumangon" class="portrait">
+            </div>
+        </section>
+
+        <section class="section skills-section" id="skills" aria-labelledby="skills-title">
+            <div class="container">
+                <div class="section-heading">
+                    <h2 id="skills-title">Skills</h2>
+                </div>
+                <div class="skill-grid">
+                    <article class="skill-card"><h3>Backend development</h3><p>Application logic, data flow, and the systems behind a product.</p></article>
+                    <article class="skill-card"><h3>Frontend development</h3><p>Building responsive interfaces and connecting them to functionality.</p></article>
+                    <article class="skill-card"><h3>Problem solving</h3><p>Breaking challenges into steps, testing ideas, and improving the result.</p></article>
+                </div>
+            </div>
+        </section>
+
+        <section class="section stack-section" id="stack" aria-labelledby="stack-title">
+            <div class="container stack-layout">
+                <div class="section-heading">
+                    <h2 id="stack-title">Tech stack</h2>
+                    <p class="section-intro">Technologies I use and my current experience with each.</p>
+                </div>
+                <div class="stack-list" role="list" aria-label="Technologies and proficiency">
+                    <div class="stack-row" role="listitem"><span class="stack-name">ReactJS</span><span class="stack-type">Frontend</span><span class="level"><i style="--level: 30%"></i></span><span class="level-label">Beginner</span></div>
+                    <div class="stack-row" role="listitem"><span class="stack-name">Python</span><span class="stack-type">Programming</span><span class="level"><i style="--level: 52%"></i></span><span class="level-label">Familiar</span></div>
+                    <div class="stack-row" role="listitem"><span class="stack-name">GDScript</span><span class="stack-type">Game development</span><span class="level"><i style="--level: 20%"></i></span><span class="level-label">Learning</span></div>
+                    <div class="stack-row" role="listitem"><span class="stack-name">MySQL</span><span class="stack-type">Database</span><span class="level"><i style="--level: 30%"></i></span><span class="level-label">Beginner</span></div>
+                    <div class="stack-row" role="listitem"><span class="stack-name">Flutter</span><span class="stack-type">App development</span><span class="level"><i style="--level: 30%"></i></span><span class="level-label">Beginner</span></div>
+                    <div class="stack-row" role="listitem"><span class="stack-name">Supabase</span><span class="stack-type">Backend platform</span><span class="level"><i style="--level: 30%"></i></span><span class="level-label">Beginner</span></div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section projects-section" id="projects" aria-labelledby="projects-title">
+            <div class="container">
+                <div class="projects-heading">
+                    <div class="section-heading">
+                            <h2 id="projects-title">Projects</h2>
+                    </div>
+                    <p class="section-intro">My thesis project, with contributions to both frontend and backend.</p>
+                </div>
+                <article class="project-card">
+                    <div class="project-image">
+                        <img src="assets/images/homegrowns.png" alt="The Homegrowns project website, showing a local creative café storefront" loading="lazy">
+                    </div>
+                    <div class="project-details">
+                        <div class="project-title-row"><h3>THE HOMEGROWNS</h3></div>
+                        <p class="project-description">A digital presence for The Homegrowns, bringing its story, menu, events, and community together in one place.</p>
+                        <div class="project-contribution"><span>MY CONTRIBUTION</span><p>Worked on both frontend and backend development, with primary focus on backend implementation.</p></div>
+                        <div class="tag-list" aria-label="Project areas"><span>Frontend</span><span>Backend</span><span>Thesis</span></div>
+                        <a class="project-link" href="https://github.com/Bojack360" target="_blank" rel="noreferrer">Explore on GitHub</a>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <section class="contact-section" id="contact" aria-labelledby="contact-title">
+            <div class="container contact-inner">
+                <h2 id="contact-title">Contact</h2>
+                <p>Connect with me on GitHub.</p>
+                <a class="button button-light" href="https://github.com/Bojack360" target="_blank" rel="noreferrer">Find me on GitHub</a>
+            </div>
+        </section>
+    </main>
+    <footer class="footer container"><a class="brand" href="#home">SD<span></span></a><p></p><a href="#home" class="back-top">BACK TO TOP</a></footer>
+</body>
+</html>
